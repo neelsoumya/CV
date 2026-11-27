@@ -56,6 +56,8 @@ All links below are relative to this repository (https://github.com/neelsoumya/C
 
 ### Short versions of the CV
 
+* [Short 2 page CV PDF](https://github.com/neelsoumya/CV/blob/master/soumya_cv_2page.pdf)
+* [Short 2 page CV LaTeX](https://github.com/neelsoumya/CV/blob/master/soumya_cv_2page.tex)
 * [Short CV (PDF)](CV_SoumyaBanerjee_SHORT.pdf) and [(Word)](CV_SoumyaBanerjee_SHORT.doc)
 * [Very short CV (PDF)](CV_SoumyaBanerjee_VERYSHORT.pdf) and [(Word)](CV_SoumyaBanerjee_VERYSHORT.docx)
 * [One page CV (PDF)](soumya_onepage_cv.pdf) and [LaTeX source](soumya_onepage_cv.tex)
